@@ -121,7 +121,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -283,7 +283,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -508,7 +508,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -640,7 +640,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}', 'tar') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         mem: 4096
         debug: true
@@ -707,7 +707,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}', '9p') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         mem: 4096
         debug: true
@@ -821,7 +821,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -928,7 +928,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in Alpine
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -1017,7 +1017,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in Alpine
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -1065,7 +1065,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1186,7 +1186,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         mem: 4096
         debug: true
@@ -1248,7 +1248,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         mem: 4096
         debug: true
@@ -1328,7 +1328,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         mem: 4096
         debug: true
@@ -1389,7 +1389,7 @@ jobs:
     - name: Test in Alpine
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","sshfs","nfs","tar"],"aarch64":["rsync","scp","sshfs","nfs","tar"],"riscv64":["rsync","scp","sshfs","nfs","tar"],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         mem: 4096
         debug: true
@@ -1463,7 +1463,7 @@ jobs:
     - name: Test in Alpine
       id: testerr
       continue-on-error: true
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -1509,7 +1509,7 @@ jobs:
     - name: Test in Alpine
       id: testpass
       continue-on-error: true
-      uses: vmactions/alpine-vm@6440d0564ecb652ae8c03c1332acac52daa1b318
+      uses: vmactions/alpine-vm@73990f6b054de51448dfd41dcaaddb295460994d
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
