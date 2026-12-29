@@ -1,6 +1,6 @@
 {
   "name": "vmactions-Alpine",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "GitHub actions for Alpine",
   "type": "module",
   "main": "index.js",
